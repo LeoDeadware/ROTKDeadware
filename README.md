@@ -1,4 +1,6 @@
-# ROTK for Mac
+# The Lord of the Rings: The Return of the King for Mac (Xbox port, Apple Silicon)
+
+**Website, screenshots and install guide:** [deadware.games/rotk](https://deadware.games/rotk/) · [українською](https://deadware.games/uk/rotk/)
 
 *The Lord of the Rings: The Return of the King* (original Xbox), running natively on macOS (Apple silicon: M1 and newer).
 You need your own copy of the game: this repository and the DMG contain **no game data and no game code** (only our HD texture packs).
